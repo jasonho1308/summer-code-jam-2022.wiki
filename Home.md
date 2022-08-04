@@ -4,7 +4,7 @@ In this game, you can:
 - explore and fight different mobs 
 - buy equipments in shop 
 - chat with strangers and your friends
-- enjoy the process of creating a frontend
+- enjoy the process of creating a frontend :)
 
 
 
