@@ -11,5 +11,5 @@ You cannot fight without attacking
 ```
 
 ### Output
-Battle logs if successful
+Battle logs if successful\
 Error output if not
